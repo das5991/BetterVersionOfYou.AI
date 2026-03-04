@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-border: #e2e8f0;
+  --color-foreground: #0f172a;
+  --color-background: #ffffff;
+  --color-primary: #3b82f6;
+  --color-primary-foreground: #ffffff;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply antialiased min-h-screen font-sans;
+  }
+}
